@@ -1,0 +1,13 @@
+Name: Dr. Naveen Prasad
+Department: Computer Science and Engineering
+Research Areas: Machine Learning Theory, Optimization, Reinforcement Learning
+Bio: Dr. Naveen Prasad studies theoretical foundations of optimization algorithms
+used in deep learning training, along with applied reinforcement learning for
+resource scheduling problems.
+Current Projects:
+- Convergence analysis of adaptive optimizers under non-convex settings
+- RL-based scheduling for campus compute cluster job allocation
+Publications:
+- "On the Convergence of Adaptive Gradient Methods Revisited", NeurIPS Workshop, 2024
+Open Slots: 1 (strong math background preferred)
+Contact: naveen.prasad@vardhaman.edu

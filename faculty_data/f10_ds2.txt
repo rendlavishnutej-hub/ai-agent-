@@ -1,0 +1,13 @@
+Name: Dr. Anjali Bhatt
+Department: Computer Science and Engineering
+Research Areas: Data Mining, Time Series Analysis, Educational Data Mining
+Bio: Dr. Anjali Bhatt applies data mining techniques to student performance data,
+building early-warning systems for academic risk and personalized learning
+path recommendations.
+Current Projects:
+- Early-warning system for at-risk student identification
+- Time-series forecasting of semester-wise academic performance
+Publications:
+- "Educational Data Mining for Early Intervention: A Case Study", IEEE EDM, 2023
+Open Slots: 2
+Contact: anjali.bhatt@vardhaman.edu

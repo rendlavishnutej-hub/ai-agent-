@@ -1,0 +1,13 @@
+Name: Dr. Divya Sharma
+Department: Computer Science and Engineering
+Research Areas: Human-Computer Interaction, Accessibility, Educational Technology
+Bio: Dr. Divya Sharma designs and evaluates accessible interfaces for learners with
+visual and motor impairments, and studies UX patterns in ed-tech platforms used
+across rural Indian schools.
+Current Projects:
+- Screen-reader-optimized interface design for regional-language e-learning apps
+- Gesture-based interaction for motor-impaired users on low-cost tablets
+Publications:
+- "Accessible EdTech for Rural Classrooms: Design Guidelines", ACM ASSETS, 2023
+Open Slots: 2
+Contact: divya.sharma@vardhaman.edu

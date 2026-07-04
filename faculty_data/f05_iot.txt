@@ -1,0 +1,13 @@
+Name: Dr. Lavanya Reddy
+Department: Computer Science and Engineering
+Research Areas: Internet of Things, Smart Agriculture, Embedded Systems
+Bio: Dr. Lavanya Reddy designs low-power sensor networks for precision agriculture,
+including soil moisture, and crop health monitoring systems deployed with regional
+farming cooperatives.
+Current Projects:
+- LoRaWAN-based soil sensor mesh for smart irrigation
+- Solar-powered edge gateways for rural connectivity
+Publications:
+- "Low-Power LoRaWAN Networks for Precision Agriculture in Telangana", IEEE IoT Journal, 2024
+Open Slots: 2
+Contact: lavanya.reddy@vardhaman.edu

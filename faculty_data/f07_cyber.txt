@@ -1,0 +1,14 @@
+Name: Dr. Vikram Chowdary
+Department: Computer Science and Engineering
+Research Areas: Cybersecurity, Network Security, Intrusion Detection Systems
+Bio: Dr. Vikram Chowdary researches ML-based intrusion detection and adversarial
+robustness of network security models. He also runs the department's CTF team and
+mentors students preparing for OSCP-style practical security work.
+Current Projects:
+- Adversarial-robust intrusion detection using ensemble ML
+- Honeypot-based threat intelligence collection for campus networks
+Publications:
+- "Adversarial Robustness in ML-Based Network Intrusion Detection", IEEE TDSC, 2024
+- "A Honeypot Framework for Academic Network Threat Intelligence", ACM CCS Workshop, 2023
+Open Slots: 3 (encourages students with Kali Linux / packet analysis experience)
+Contact: vikram.chowdary@vardhaman.edu

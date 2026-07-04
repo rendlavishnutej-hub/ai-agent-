@@ -1,0 +1,12 @@
+Name: Dr. Mohammed Farhan
+Department: Computer Science and Engineering
+Research Areas: Internet of Things, Industrial Automation, Edge Computing
+Bio: Dr. Mohammed Farhan works on predictive maintenance systems for manufacturing
+using vibration and thermal sensor data combined with lightweight edge ML models.
+Current Projects:
+- Predictive maintenance dashboard for campus HVAC systems
+- Edge-based anomaly detection for industrial IoT
+Publications:
+- "TinyML for Predictive Maintenance in Resource-Constrained Settings", IEEE Sensors, 2023
+Open Slots: 1
+Contact: mohammed.farhan@vardhaman.edu

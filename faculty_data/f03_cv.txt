@@ -1,0 +1,14 @@
+Name: Dr. Priya Deshmukh
+Department: Computer Science and Engineering
+Research Areas: Computer Vision, Medical Image Analysis, Deep Learning
+Bio: Dr. Priya Deshmukh focuses on convolutional and transformer-based architectures
+for diagnostic imaging, particularly chest X-ray and retinal scan classification.
+She collaborates with a local hospital network for annotated datasets.
+Current Projects:
+- Diabetic retinopathy grading with vision transformers
+- Federated learning for privacy-preserving medical imaging
+Publications:
+- "ViT-based Grading of Diabetic Retinopathy", MICCAI Workshop, 2024
+- "Federated Learning Across Hospital Networks: A Case Study", IEEE Access, 2023
+Open Slots: 2
+Contact: priya.deshmukh@vardhaman.edu

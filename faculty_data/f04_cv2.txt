@@ -1,0 +1,13 @@
+Name: Dr. Suresh Iyer
+Department: Computer Science and Engineering
+Research Areas: Computer Vision, Autonomous Systems, Object Detection
+Bio: Dr. Suresh Iyer's lab builds real-time perception stacks for low-cost robotics
+platforms, with an emphasis on embedded deployment of YOLO-family detectors on
+Raspberry Pi and Jetson Nano hardware.
+Current Projects:
+- Real-time pothole detection for two-wheelers using edge devices
+- Lightweight multi-object tracking for campus surveillance
+Publications:
+- "Edge-Deployable Object Detection for Road Infrastructure Monitoring", ICCV Workshop, 2023
+Open Slots: 3 (hardware components partially funded by department)
+Contact: suresh.iyer@vardhaman.edu

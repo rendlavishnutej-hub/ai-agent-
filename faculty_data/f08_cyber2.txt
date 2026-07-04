@@ -1,0 +1,14 @@
+Name: Dr. Shalini Nair
+Department: Computer Science and Engineering
+Research Areas: Cybersecurity, Malware Analysis, Applied Cryptography
+Bio: Dr. Shalini Nair's research spans static/dynamic malware analysis and
+lightweight cryptographic protocols for IoT devices. She frequently collaborates
+with Dr. Chowdary on joint security projects and workshops.
+Current Projects:
+- Behavioral malware classification using API call sequences
+- Lightweight encryption schemes for constrained IoT devices
+Publications:
+- "Behavioral Classification of Malware via System Call Graphs", USENIX Security Poster, 2024
+- "Lightweight Cryptography for Constrained IoT: A Survey", ACM CSUR, 2023
+Open Slots: 2
+Contact: shalini.nair@vardhaman.edu

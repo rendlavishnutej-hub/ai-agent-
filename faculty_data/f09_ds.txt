@@ -1,0 +1,13 @@
+Name: Dr. Ramesh Kulkarni
+Department: Computer Science and Engineering
+Research Areas: Data Mining, Big Data Analytics, Recommender Systems
+Bio: Dr. Ramesh Kulkarni works on scalable recommendation algorithms and mining
+large behavioral datasets, with recent work on cold-start problems in
+recommender systems for regional e-commerce platforms.
+Current Projects:
+- Cold-start recommendation using hybrid content-collaborative models
+- Large-scale clickstream analysis pipelines using Spark
+Publications:
+- "Solving Cold-Start with Hybrid Embeddings in Regional E-Commerce", KDD Workshop, 2023
+Open Slots: 2
+Contact: ramesh.kulkarni@vardhaman.edu

@@ -1,0 +1,14 @@
+Name: Dr. Karthik Menon
+Department: Computer Science and Engineering
+Research Areas: Natural Language Processing, Conversational AI, Retrieval-Augmented Generation
+Bio: Dr. Karthik Menon researches dialogue systems and RAG pipelines for domain-specific
+chatbots. He has industry experience building customer-support LLM agents before
+joining academia, and is currently exploring agentic tool-use architectures.
+Current Projects:
+- Multi-agent RAG for academic advising chatbots
+- Hallucination detection in retrieval-augmented systems
+Publications:
+- "Grounding LLM Agents with Structured Retrieval", NAACL, 2024
+- "Evaluating Faithfulness in RAG Pipelines", arXiv, 2023
+Open Slots: 1 (Semester project, prefers students with Python + API experience)
+Contact: karthik.menon@vardhaman.edu

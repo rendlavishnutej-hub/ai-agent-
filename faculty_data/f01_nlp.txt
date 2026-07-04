@@ -1,0 +1,15 @@
+Name: Dr. Ananya Rao
+Department: Computer Science and Engineering
+Research Areas: Natural Language Processing, Low-Resource Language Modeling, Text Summarization
+Bio: Dr. Ananya Rao works on NLP for Indian regional languages, with a focus on
+low-resource machine translation and abstractive summarization. She leads the
+Language Technologies Lab and is particularly interested in transformer
+efficiency for on-device inference.
+Current Projects:
+- Code-mixed Telugu-English sentiment analysis
+- Lightweight transformer distillation for mobile NLP
+Publications:
+- "Efficient Transformers for Code-Mixed Text Classification", ACL Workshop, 2024
+- "Low-Resource Summarization for Dravidian Languages", EMNLP Findings, 2023
+Open Slots: 2 (Summer project + 1 semester capstone)
+Contact: ananya.rao@vardhaman.edu
